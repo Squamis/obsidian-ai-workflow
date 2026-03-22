@@ -1,0 +1,5 @@
+# Obsidian workspace and cache (user-specific, not portable)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
