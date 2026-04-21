@@ -57,6 +57,21 @@ For processing books, articles, podcasts:
 - Section items go in priority subsections, not under parent headers
 - Date stamp items when moving out of intake: `[moved from intake YYYY-MM-DD]`
 
+## Voice Memo Intake
+
+A second intake channel exists for content dictated via Apple Voice Memo while reading or walking. Transcripts land in `voice memo intake.md` (pasted in reverse chronological order because of how copy-paste works). A dedicated `voice-memo-intake` skill processes them:
+
+- Routes lit-note dictation into the matching existing literature note, conforming to that note's format — never imposing a new one.
+- Extracts mid-stream agent-asides ("hey Claude, add X to my to-do list") and routes them to the TO DO LIST.
+- Tracks verbal fillers (`um`, `uh`, `you know`, stutters, yeah-repetitions) in a companion tracker file so the user can notice and work on them over time.
+- Clears the intake after processing.
+
+See [[SOPs/Voice memo reading workflow]] for the capture procedure.
+
+## LLM Wiki
+
+A separate, agent-maintained knowledge base (Karpathy-style) sits alongside the Zettelkasten. It is not part of this demo repo. Key rule if you encounter it: **do not write into the main vault from the wiki, and do not transclude wiki content into personal notes.** The boundary is strict — the Zettelkasten is the user's voice; the wiki is agent-authored. See [[Karpathy-style LLM Wiki]].
+
 ## Section Definitions
 
 - **"Next steps"** = actionable items that do NOT require a computer
